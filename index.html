@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Digital</title>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="موقع ويب احترافي تم تطويره باستخدام HTML و CSS و JavaScript، يحتوي على تصميم متجاوب، تفاعلات ديناميكية، وتجربة مستخدم سلسة، ويعرض مهاراتي ومشاريعي في تطوير الويب."
+    />
+    <meta
+      name="keywords"
+      content="HTML, CSS, JavaScript, Web Development, Front End, Responsive Design, Portfolio, Web Projects, UI, UX"
+    />
+    <meta http-equiv="X-UA-Compatible" content="IE-edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Render All Elements Normaly -->
+    <link rel="stylesheet" href="CSS/normalize.css" />
+    <!-- Font Awesome Library -->
+    <link rel="stylesheet" href="CSS/font-awesome.min.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Icon -->
+    <link rel="icon" href="Images/logo.svg" />
+    <!-- Main CSS File -->
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <!-- Start Header Section -->
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <div class="logo">
+            <h1>
+              <a href="#">
+                <span class="fa fa-cloud"></span>
+                Digital
+              </a>
+            </h1>
+          </div>
+          <i class="toggle fa fa-bars"></i>
+          <ul class="nav">
+            <li><a href="#" data-section=".home">Home</a></li>
+            <li><a href="#" data-section=".about">About</a></li>
+            <li><a href="#" data-section=".services">Services</a></li>
+            <li class="dropdown">
+              <a href="#" class="down other">Dropdown</a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a href="#" data-section=".marketing">Marketing Process</a>
+                </li>
+                <li><a href="#" data-section=".digital">Digital</a></li>
+                <li><a href="#" data-section=".portfolio">Portfolio</a></li>
+              </ul>
+            </li>
+            <span class="fa fa-angle-down"></span>
+            <li><a href="#" data-section=".partners">Partners</a></li>
+            <li class="login"><a href="#" class="other">login</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <!-- End Header Section -->
+    <!-- Start Home Section -->
+    <div class="home" id="home">
+      <div class="container">
+        <div class="box">
+          <h2>Welcome To Digital Marketing Agency</h2>
+          <p>
+            Integer pulvinar leo id viverra feugiat. Pellentesque libero justo,
+            semper at tempus vel, ultrices in ligula. Nulla ut sollicitudin
+            velit. Sed porttitor orci vel fermentum maximus. Curabitur ut turpis
+            massa.
+          </p>
+          <a href="#">Read More</a>
+          <a href="#" class="btn">Watch Video</a>
+        </div>
+        <div class="image">
+          <img src="Images/bannerpng.png" alt="Image" draggable="false" />
+        </div>
+      </div>
+    </div>
+    <!-- End Home Section -->
+    <!-- Start About Section -->
+    <div class="about" id="about">
+      <div class="container">
+        <div class="box">
+          <h2>About Us</h2>
+        </div>
+        <div class="box">
+          <h3>Welcome To Our Digital Marketing Agency Website</h3>
+          <p class="p">
+            Integer pulvinar leo id viverra feugiat. Pellentesque libero justo,
+            semper at tempus vel, ultrices in ligula. Nulla uter sollicitudin
+            velit. Sed porttitor orci vel ferm.
+          </p>
+          <p>
+            Integer pulvinar leo id viverra feugiat. Pellentesque libero justo,
+            semper at tempus vel, ultrices in ligula. Nulla uter sollicitudin
+            velit. Sed porttitor orci vel fermentum elit maximus. Curabitur ut
+            turpis massa in condimentum libero. Pellentesque maximus.
+          </p>
+        </div>
+        <div class="box">
+          <img src="Images/1.png" alt="Image" draggable="false" />
+        </div>
+      </div>
+    </div>
+    <!-- End About Section -->
+    <!-- Start Services Section -->
+    <div class="services" id="services">
+      <div class="section-title">
+        <h2 class="main-title">What We Provide</h2>
+        <span class="line"></span>
+      </div>
+      <div class="container">
+        <div class="box">
+          <div class="icon">
+            <i class="color fa fa-bandcamp"></i>
+          </div>
+          <h3>Branding</h3>
+          <p>
+            Excepteur sint occaecat non proident, sunt in culpa quis. Phasellus
+            lacinia id erat eu ullamcorper.
+          </p>
+        </div>
+        <div class="box">
+          <div class="icon">
+            <i class="clor fa fa-codepen"></i>
+          </div>
+          <h3>Marketing</h3>
+          <p>
+            Excepteur sint occaecat non proident, sunt in culpa quis. Phasellus
+            lacinia id erat eu ullamcorper.
+          </p>
+        </div>
+        <div class="box">
+          <div class="icon">
+            <i class="btc fa fa-btc"></i>
+          </div>
+          <h3>Advertising</h3>
+          <p>
+            Excepteur sint occaecat non proident, sunt in culpa quis. Phasellus
+            lacinia id erat eu ullamcorper.
+          </p>
+        </div>
+        <div class="box">
+          <div class="icon">
+            <i class="i fa fa-cloud"></i>
+          </div>
+          <h3>Product Sales</h3>
+          <p>
+            Excepteur sint occaecat non proident, sunt in culpa quis. Phasellus
+            lacinia id erat eu ullamcorper.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- End Services Section -->
+    <!-- Start Marketing Section -->
+    <div class="marketing" id="marketing">
+      <div class="section-title">
+        <h2 class="main-title">Marketing Process</h2>
+        <span class="line"></span>
+      </div>
+      <div class="container">
+        <div class="box">
+          <img src="Images/1.png" alt="Image" draggable="false" />
+          <h3>Marketing Products</h3>
+          <p>
+            Excepteur ut occaecat proident, sunt in culpa quis. Phasellus
+            lacinia id erat risus quis.
+          </p>
+        </div>
+        <div class="box">
+          <img src="Images/2.png" alt="Image" draggable="false" />
+          <h3>Advertising Agency</h3>
+          <p>
+            Excepteur ut occaecat proident, sunt in culpa quis. Phasellus
+            lacinia id erat risus quis.
+          </p>
+        </div>
+        <div class="box">
+          <img src="Images/1.png" alt="Image" draggable="false" />
+          <h3>Process Planning</h3>
+          <p>
+            Excepteur ut occaecat proident, sunt in culpa quis. Phasellus
+            lacinia id erat risus quis.
+          </p>
+        </div>
+        <div class="box">
+          <img src="Images/2.png" alt="Image" draggable="false" />
+          <h3>Product Sales</h3>
+          <p>
+            Excepteur ut occaecat proident, sunt in culpa quis. Phasellus
+            lacinia id erat risus quis.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!-- End Marketing Section -->
+    <!-- Start Digital Section -->
+    <div class="digital" id="digital">
+      <div class="container">
+        <div class="box">
+          <div class="info">
+            <h3>Digital Marketing Business Agency</h3>
+            <p>
+              Lorem ipsum dolor sit amet Neque porro quisquam est qui dolorem
+              Lorem int ipsum dolor sit amet when an unknown printer took a
+              galley of type.Vivamus id tempor felis. Cras sagittis mi sit amet
+              malesuada mollis. Mauris porroinit consectetur cursus tortor vel
+              interdum.
+            </p>
+          </div>
+          <div class="image">
+            <img src="Images/banner.png" alt="Image" draggable="false" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End Digital Section -->
+    <!-- Start Portfolio Section -->
+    <div class="portfolio" id="portfolio">
+      <div class="marketing" id="marketing">
+        <div class="section-title">
+          <h2 class="main-title">Our Portfolio</h2>
+          <span class="line"></span>
+        </div>
+      </div>
+      <div class="container">
+        <div class="box">
+          <img src="Images/g1.jpg" alt="Image" draggable="false" />
+        </div>
+        <div class="box">
+          <img src="Images/g2.jpg" alt="Image" draggable="false" />
+        </div>
+        <div class="box">
+          <img src="Images/g3.jpg" alt="Image" draggable="false" />
+        </div>
+        <div class="box">
+          <img src="Images/g4.jpg" alt="Image" draggable="false" />
+        </div>
+        <div class="box">
+          <img src="Images/g5.jpg" alt="Image" draggable="false" />
+        </div>
+        <div class="box">
+          <img src="Images/g6.jpg" alt="Image" draggable="false" />
+        </div>
+        <div class="box">
+          <img src="Images/g7.jpg" alt="Image" draggable="false" />
+        </div>
+        <div class="box">
+          <img src="Images/g8.jpg" alt="Image" draggable="false" />
+        </div>
+      </div>
+    </div>
+    <!-- End Portfolio Section -->
+    <!-- Start Partners Section -->
+    <div class="partners" id="partners">
+      <h2 class="main-title">Our Marketing Partners</h2>
+      <div class="container">
+        <div class="box">
+          <i class="fa fa-codepen"></i>
+        </div>
+        <div class="box">
+          <i class="fa fa-lastfm"></i>
+        </div>
+        <div class="box">
+          <i class="fa fa-codiepie"></i>
+        </div>
+        <div class="box">
+          <i class="fa fa-drupal"></i>
+        </div>
+        <div class="box">
+          <i class="fa fa-dashcube"></i>
+        </div>
+        <div class="box">
+          <i class="fa fa-skyatlas"></i>
+        </div>
+      </div>
+    </div>
+    <!-- End Partners Section -->
+    <!-- Start Footer Section -->
+    <footer>
+      <div class="container">
+        <div class="box">
+          <h3>WHO WE ARE</h3>
+          <p>
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+            accusantium ipsum doloremque elit laudantium, totam rem aperiam,
+            eaque ipsa quae. Excepteur ut occaecat proident, sunt voluptatem et
+            accusantium doloremque elit dolor sit amet.
+          </p>
+          <h4>Trusted by more than 1000+ people</h4>
+        </div>
+        <div class="boxx">
+          <h3>LATEST NEWS</h3>
+          <h4>
+            <span class="fa fa-twitter"></span>
+            Sed ut piciatis unde natus
+          </h4>
+          <p>Sed ut perspiciatis unde omnis iste natus error sit volupta....</p>
+          <p class="italic">23 Nov 2018.</p>
+          <h4>
+            <span class="fa fa-twitter"></span>
+            Modi tempra incunt sit
+          </h4>
+          <p>Sed ut perspiciatis unde omnis iste natus error sit volupta....</p>
+          <p>24 Nov 2018.</p>
+        </div>
+        <div class="boox">
+          <h3>CONTACT US</h3>
+          <h4>
+            <span class="fa fa-map-marker"></span>
+            Location
+          </h4>
+          <p>Marketing Agency, 5th cross, 4th building, New York City.</p>
+          <h4>
+            <span class="fa fa-phone"></span>
+            Phone
+          </h4>
+          <p>+121 098 8907 9987</p>
+          <h4>
+            <span class="fa fa-envelope-open"></span>
+            Email
+          </h4>
+          <p>info@example.com</p>
+        </div>
+        <div class="list">
+          <h3>QUICK LINKS</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#">Process</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>
+          Digital &copy; <span class="year"></span>.All Rights Reserved | Design
+          by
+          <span>el-bssawy.</span>
+        </p>
+      </div>
+    </footer>
+    <!-- End Footer Section -->
+    <div class="scroll-to-top">
+      <i class="fa fa-angle-double-up"></i>
+    </div>
+    <script src="JS/main.js"></script>
+  </body>
+</html>
